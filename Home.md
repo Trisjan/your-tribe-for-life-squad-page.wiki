@@ -3,7 +3,7 @@
 ## Navigeer door deze wiki heen!
 * 👀 [Analyse](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Analyse)
 * 📐 [Ontwerp](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Ontwerpen)
-* 🔨 [Bouwen]()
+* 🔨 [Bouwen](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Bouwen)
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()
 
