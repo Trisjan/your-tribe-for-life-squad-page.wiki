@@ -1,9 +1,7 @@
 😁Welcome to the your-tribe-for-life-squad-page wiki!
 
 ## Navigeer door deze wiki heen!
-* 📝 [Debriefing]()
 * 📐 [Ontwerp](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Ontwerpen)
-* 👀 [Analyse]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()
