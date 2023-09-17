@@ -1,7 +1,7 @@
 😁Welcome to the your-tribe-for-life-squad-page wiki!
 
 ## Navigeer door deze wiki heen!
-* 👀 [Analyse]()
+* 👀 [Analyse](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Analyse)
 * 📐 [Ontwerp](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Ontwerpen)
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
