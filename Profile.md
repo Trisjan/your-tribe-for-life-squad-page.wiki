@@ -143,3 +143,14 @@ De clicked class die toegevoegd en removed wordt geeft de knop een andere kleur.
 	background-color: aqua;
 }
 ```
+
+### Resultaat
+Zero state
+<img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/01a491c6-582d-4d11-8d9d-214eba7e0bb6" width= 50%>
+
+Squad A
+<img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/2e49e923-c008-40b2-ace2-d72c3617615d" width= 50%>
+
+Squad B
+<img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/0a01f0b4-312a-4aca-85dc-c3d318668839" width= 50%>
+
