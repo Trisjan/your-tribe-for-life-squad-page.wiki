@@ -1,5 +1,5 @@
 ## Idee
-Het idee is dat je van elke member van de squads een avatar, naam en github tag ziet. Ook wordt je geredirect naar de github pagina als je op de card klikt.
+Het idee is dat je van elke member van de squads een avatar, naam en github tag ziet. Ook wordt je geredirect naar de github pagina als je op de card klikt. Dit idee is geïnspireerd van het design van Eliza.
 
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/586ce4a4-684b-404f-8b64-631cb91701a2" width= 20%>
 
@@ -10,10 +10,9 @@ In de slicemachine heb ik eerst een repeatable slice gemaakt waarin je een image
 <br>
 
 ### Data meegeven
-Deze slice geef je daarna data in Prismic, dit doe je voor alle 48 members van de tribe.
+Deze slice geef je daarna data in Prismic, dit doe je voor alle 48 members van de tribe. Ik heb hier veel hulp gehad van Ivar.
 
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/681d296d-721f-49a5-9395-db4c5a49838a" width= 60%>
-
 
 ## Visual Studio Code
 ### Data ophalen
@@ -109,7 +108,9 @@ Ik heb de animatie geïnspecteerd in google en zoals je kunt zien laad het eerst
 ![image](https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/8542d25b-54ec-48c7-be94-6ecb0ece4d58)
 
 ## Javascript
-Ons originele idee was om aparte pagina's te hebben voor de squadpages. Ik had dus in eerste instantie routes aangemaakt voor de Squad A en Squad B pagina's. Omdat het niet lukte data in te laden op pagina's die niet de homepage waren heb ik er uiteindelijk voor gekozen alle data op de homepage te tonen. Om de illusie te geven van aparte pagina's heb ik ervoor gekozen de onnodige data niet te displayen.
+Ons originele idee was om aparte pagina's te hebben voor de squadpages. Ik had dus in eerste instantie routes aangemaakt voor de Squad A en Squad B pagina's. Omdat het niet lukte data in te laden op pagina's die niet de homepage waren heb ik er uiteindelijk voor gekozen alle data op de homepage te tonen. Om de illusie te geven van aparte pagina's heb ik ervoor gekozen de onnodige data niet te displayen. 
+
+Het lukte me in eerste instantie niet om de javascript werkend te krijgen maar na een goede tip van Ivar heb ik het in de app.html gezet en dit werkte uiteindelijk.
 
 De onderstaande code zorgt ervoor dat de juiste data weergeven wordt. Ik heb beide squads standaard op `display:none` gezet. Als de gebruiker op button1 klikt zal Squad A op `display:grid` gezet worden terwijl Squad B op `display:none` blijft en dit vice-versa met button2. Ook zal de 'clicked' class toegevoegd of verwijderd worden waar nodig.
 
@@ -146,11 +147,14 @@ De clicked class die toegevoegd en removed wordt geeft de knop een andere kleur.
 
 ### Resultaat
 Zero state
+<br>
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/01a491c6-582d-4d11-8d9d-214eba7e0bb6" width= 50%>
 
 Squad A
+<br>
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/2e49e923-c008-40b2-ace2-d72c3617615d" width= 50%>
 
 Squad B
+<br>
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/0a01f0b4-312a-4aca-85dc-c3d318668839" width= 50%>
 
