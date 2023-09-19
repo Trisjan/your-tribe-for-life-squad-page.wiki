@@ -47,7 +47,7 @@ In de eerste versie haalde ik de members individueel op door de array handmatig 
 
 Ik heb uiteindelijk een loop gemaakt die langs alle items in de slice gaat. Zo heb je 48 keer minder code en kan je makkelijk een nieuwe member toevoegen door de 48 te wijzigen.
 
-In deze versie kun je de aanpassingen die ik voor versie 1 moest maken weglaten. Zo kun je dus {item.name} egbruiken in plaats van {slice.items[0].name}.
+In deze versie kun je de aanpassingen die ik voor versie 1 moest maken weglaten. Zo kun je dus {item.name} gebruiken in plaats van {slice.items[0].name}.
 ``` svelte
 {#each slice.items.slice(0, 48) as item}
 	<div class="grid">
