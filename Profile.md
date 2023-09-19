@@ -29,7 +29,7 @@ Bovenaan de pagina haal je de slice data op uit de slice in Prismic.
 ```
 
 ### Versie 1
-In de eerste versie haalde ik de members individueel op door de array handmatig langs te gaan van member 0 t/m 47. Dit zorgde voor veel regels van herhalende code.
+In de eerste versie haalde ik de members individueel op door de array handmatig langs te gaan van member 0 t/m 47. Dit zorgde voor veel regels van herhalende code. (Dus het onderstaande stuk code 48 keer)
 
 ``` svelte
 <div class="grid">
