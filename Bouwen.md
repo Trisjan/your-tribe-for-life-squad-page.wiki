@@ -15,7 +15,7 @@ Besproken branch aan te maken met elk component " feature / component "
 - feature/navigation - Trisjan
 - feature/introduction - Eliza
 - feature/description - Tobias
-- feature/profile - Marco
+- [feature/profile - Marco](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Profile)
 - feature/name - Ivar
 
 ### Team Code Conventies
