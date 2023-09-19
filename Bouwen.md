@@ -29,4 +29,7 @@ Na het hebben van alle components heeft Trisjan als repo leider de codes zitten 
 ### Versie 1.0
 De pagina nu met alle losse components: 
 
+### Content op prismic.io
+Om de verschillende studenten uit squad A en B in te laden, moesten we eerst alle nodige info invullen op prismic. 
+
 
