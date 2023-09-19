@@ -48,6 +48,7 @@ In de eerste versie haalde ik de members individueel op door de array handmatig 
 
 Ik heb uiteindelijk een loop gemaakt die langs alle items in de slice gaat. Zo heb je 48 keer minder code en kan je makkelijk een nieuwe member toevoegen door de 48 te wijzigen.
 
+In deze versie kun je de aanpassingen die ik voor versie 1 moest maken weglaten. Zo kun je dus {item.name} egbruiken in plaats van {slice.items[0].name}.
 ``` svelte
 {#each slice.items.slice(0, 48) as item}
 	<div class="grid">
@@ -61,3 +62,52 @@ Ik heb uiteindelijk een loop gemaakt die langs alle items in de slice gaat. Zo h
 	</div>
 {/each}
 ```
+
+### Animaties
+Ik heb met [de code van Joost](https://github.com/joostf/skateboards) als inspiratie animaties toegevoegd aan de h1 en PrismicRichText velden.
+
+Je begint door de animaties te importeren. Ik gebruik hier standaard Svelte transities dus ik verwijs hier naar de Svelte map.
+```js
+import { fly } from 'svelte/transition';
+import { backOut } from 'svelte/easing';
+import { onMount } from 'svelte';
+```
+
+De animatie wordt alleen afgespeeld als de boolean animate true is. Deze is standaard false. Animate is true onMount, dit betekent dat het true is als de pagina opgestart wordt. De animatie speelt dus af als je de pagina opent of refreshed.
+```js
+let animate = false;
+
+onMount(() => {
+	animate = true;
+});
+```
+
+De if statement checkt of animate true is. Als animate true is zat de animatie afgespeeld worden. In de onderstaande animatie zal de tekst van de positie x: -200 het scherm in vliegen. Ik heb een unieke delay op beide onderdelen gezet zodat ze niet tegelijk inladen.
+```js
+{#if animate}
+	<h1 in:fly={{ x: -200, easing: backOut, delay: 500 }}>
+		<PrismicRichText field={slice.primary.hero_title} />
+	</h1>
+{/if}
+```
+
+De PrismicRichText laadt 500 milliseconden na de h1 pas in.
+```js
+{#if animate}
+	<section in:fly={{ x: -200, easing: backOut, delay: 1000 }}>
+		<PrismicRichText field={slice.primary.content} />
+	</section>
+{/if}
+```
+
+Hieronder is te zien hoe de animatie eruit zal zien op de website zelf
+
+https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/fe95f767-22e2-49ca-85ef-25fc0d3a68dd
+
+Ik heb de animatie geïnspecteerd in google en zoals je kunt zien laad het eerste gedeelte in na 500 milliseconden en het volgende gedeelte na 1000. Dit zijn precies de waarden die we hierboven bepaald hebben
+ 
+![image](https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/8542d25b-54ec-48c7-be94-6ecb0ece4d58)
+
+
+
+
