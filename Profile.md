@@ -108,6 +108,38 @@ Ik heb de animatie geïnspecteerd in google en zoals je kunt zien laad het eerst
  
 ![image](https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/8542d25b-54ec-48c7-be94-6ecb0ece4d58)
 
+## Javascript
+Ons originele idee was om aparte pagina's te hebben voor de squadpages. Ik had dus in eerste instantie routes aangemaakt voor de Squad A en Squad B pagina's. Omdat het niet lukte data in te laden op pagina's die niet de homepage waren heb ik er uiteindelijk voor gekozen alle data op de homepage te tonen. Om de illusie te geven van aparte pagina's heb ik ervoor gekozen de onnodige data niet te displayen.
 
+De onderstaande code zorgt ervoor dat de juiste data weergeven wordt. Ik heb beide squads standaard op `display:none` gezet. Als de gebruiker op button1 klikt zal Squad A op `display:grid` gezet worden terwijl Squad B op `display:none` blijft en dit vice-versa met button2. Ook zal de 'clicked' class toegevoegd of verwijderd worden waar nodig.
 
+```js
+const button1 = document.getElementById("button1");
+const button2 = document.getElementById("button2");
+const option1 = document.getElementById("option1");
+const option2 = document.getElementById("option2");
 
+button1.addEventListener("click", function () {
+	option1.style.display = "grid";
+	option2.style.display = "none";
+
+	button1.classList.toggle('clicked');
+	button2.classList.remove('clicked');
+});
+
+button2.addEventListener("click", function () {
+	option1.style.display = "none";
+	option2.style.display = "grid";
+
+	button2.classList.toggle('clicked');
+	button1.classList.remove('clicked');
+});
+```
+
+De clicked class die toegevoegd en removed wordt geeft de knop een andere kleur. Dit is om de gebruiker wat feedback te geven zodat duidelijk is op welke pagina ze zich bevinden.
+```css
+#button1.clicked,
+#button2.clicked {
+	background-color: aqua;
+}
+```
