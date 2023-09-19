@@ -1,5 +1,5 @@
 ## Idee
-Het idee is dat je van elke member van de squads een avatar, naam en github tag ziet. Ook wordt je geredirect naar de github pagina als je op de card klikt. Dit idee is geïnspireerd van het design van Eliza.
+Het idee is dat je van elke member van de squads een avatar, naam en github tag ziet. Ook wordt je geredirect naar de github pagina als je op de card klikt. Dit idee is geïnspireerd op het design van Eliza.
 
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/586ce4a4-684b-404f-8b64-631cb91701a2" width= 20%>
 
