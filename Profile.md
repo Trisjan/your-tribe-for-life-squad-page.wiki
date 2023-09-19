@@ -46,7 +46,7 @@ In de eerste versie haalde ik de members individueel op door de array handmatig 
 
 ### Versie 2
 
-Ik heb uiteindelijk een loop gemaakt die langs alle items in de slice gaat. Zo heb je 48 keer minder code en kan je makkelijk een nieuwe member toevoegen door de 48 te wijzigen
+Ik heb uiteindelijk een loop gemaakt die langs alle items in de slice gaat. Zo heb je 48 keer minder code en kan je makkelijk een nieuwe member toevoegen door de 48 te wijzigen.
 
 ``` svelte
 {#each slice.items.slice(0, 48) as item}
