@@ -30,7 +30,7 @@ Na het hebben van alle components heeft Trisjan als repo leider de codes zitten 
 De pagina nu met alle losse components: 
 
 ### Content op prismic.io
-Om de verschillende studenten uit squad A en B in te laden, moesten we eerst alle nodige info invullen op prismic. De info die we inladen is: de namen, de Githublinks, de Githubtags en de Github profielfoto's.
+Om de verschillende studenten uit squad A en B in te laden, moesten we eerst alle nodige info invullen op prismic. De info die we inladen is: de namen, de Githublinks, de Githubtags en de Github profielfoto's. Dit deden we efficiënt door in deze velden in de repeatable zone van de slice te zetten.
 
 ![image](https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/112855849/4209f06f-6bba-461e-882f-35af78bed32d)
 
