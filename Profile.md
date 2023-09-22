@@ -14,13 +14,13 @@ Deze slice geef je daarna data in Prismic, dit doe je voor alle 48 members van d
 
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/681d296d-721f-49a5-9395-db4c5a49838a" width= 60%>
 
-## Visual Studio Code
 ### Data ophalen
 Je haalt deze gemaakte data daarna op door de code snippets die slicemachine je geeft te kopiëren in je visual studio code.
 
 <img src= "https://github.com/Trisjan/your-tribe-for-life-squad-page/assets/61830362/36fa31b5-cb71-435c-b853-e24d99316ba3" width= 40%>
 
-Ik heb voor de velden wel aanpassingen moeten maken om het te laten werken. Zo heb je bijvoorbeeld {slice.items[0].name} in plaats van {item.name}. 
+## Visual Studio Code
+Ik heb voor bovenstaande velden in het kopje data ophalen wel aanpassingen moeten maken om het te laten werken. Zo heb je bijvoorbeeld {slice.items[0].name} in plaats van {item.name}. 
 
 Bovenaan de pagina haal je de slice data op uit de slice in Prismic.
 ``` js
