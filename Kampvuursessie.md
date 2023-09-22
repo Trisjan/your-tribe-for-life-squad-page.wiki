@@ -24,5 +24,6 @@
 - In het begin gingen we als een speer en waren we super enthousiast en ook ging de communicatie super goed Wat kan beter?
 2. Wat kan beter?
 - We begonnen erg sterk met samenwerken maar uiteindelijk liepen we niet meer op een lijn. Dit kan zijn doordat we allemaal wel moeite hadden met slicemachine. Dit hebben we allemaal individueel bestudeerd. 
+- Meer standups zodat we beter weten hoe iedereen er voor staat
 
 
