@@ -24,7 +24,9 @@ Besproken branch aan te maken met elk component " feature / component "
 - @media (min-width: 68em)
 
 ## De Component Library
-Na het hebben van alle components heeft Trisjan als repo leider de codes zitten te merchen met Emona daarnaast. Met een paar conflicten is dit gelukt. 
+Na het hebben van alle components heeft Trisjan als repo leider de codes zitten te merchen met Emona daarnaast. Met een paar conflicten is dit gelukt.
+
+bron: https://cloudcannon.com/tutorials/sveltekit-beginner-tutorial/sveltekit-components/ 
 
 ### Versie 1.0
 De pagina nu met alle losse components: 
