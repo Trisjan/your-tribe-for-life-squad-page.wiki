@@ -1,4 +1,3 @@
-[Kampvuur sessie](https://github.com/Trisjan/your-tribe-for-life-squad-page/wiki/Kampvuursessie#kampvuur-sessie)
 # Ronde 1
 ## Hoe ging het samenwerken?
 Ging erg goed, We spraken tijden af na school om aan de opdracht te werken. We hielpen elkaar met conflicten.
